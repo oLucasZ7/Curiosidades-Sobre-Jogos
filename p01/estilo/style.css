@@ -1,11 +1,11 @@
 @charset "UTF-8";
 
 :root{
-    --cor1: #FFFF0D;
-    --cor2: #DBDB37;
-    --cor3: #A8A84C;
-    --cor4: #75754C;
-    --cor5: #42423F;
+    --cor1: #16348C;
+    --cor2: #202E59;
+    --cor3: #88A2F2;
+    --cor4: #C2D1FF;
+    --cor5: #D6E0FF;
 }
 
 *{
